@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northbound – Student stories</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="stage" id="stage" aria-roledescription="carousel" aria-label="Student stories">
+  <nav class="rail" id="rail" aria-label="Choose a story"></nav>
+  <section class="slide">
+    <p class="result" id="result"></p>
+    <blockquote id="quote"></blockquote>
+    <div class="by"><b id="name"></b><span id="role"></span></div>
+    <div class="ctrl">
+      <button id="prev" aria-label="Previous story">&#8592;</button>
+      <button id="next" aria-label="Next story">&#8594;</button>
+      <button id="play" aria-label="Pause autoplay">Pause</button>
+      <span class="hint">Swipe or use arrow keys</span>
+    </div>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
